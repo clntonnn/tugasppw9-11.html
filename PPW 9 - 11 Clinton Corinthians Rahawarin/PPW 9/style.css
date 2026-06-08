@@ -1,0 +1,97 @@
+/* Universal Selector */
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body{
+    background-color:#f4f4f4;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* Login */
+.login-container{
+    background:white;
+    padding:30px;
+    width:350px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.login-container h1{
+    text-align:center;
+    margin-bottom:20px;
+    color:#333;
+}
+
+.login-container input{
+    width:100%;
+    padding:10px;
+    margin-bottom:15px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.login-container button{
+    width:100%;
+    padding:10px;
+    background-color:#3498db;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+}
+
+/* Pseudo Class Hover */
+.login-container button:hover{
+    background-color:#2980b9;
+}
+
+/* Pseudo Class Active */
+.login-container button:active{
+    background-color:#1f6691;
+}
+
+/* Dashboard */
+.dashboard-container{
+    background:white;
+    padding:30px;
+    width:600px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,0.2);
+}
+
+.dashboard-container h1{
+    text-align:center;
+    margin-bottom:20px;
+}
+
+.dashboard-container p{
+    margin-bottom:15px;
+}
+
+.card{
+    background:#ecf0f1;
+    padding:15px;
+    border-left:5px solid #3498db;
+    margin-bottom:20px;
+}
+
+.logout-btn{
+    display:inline-block;
+    text-decoration:none;
+    background:#e74c3c;
+    color:white;
+    padding:10px 15px;
+    border-radius:5px;
+}
+
+.logout-btn:hover{
+    background:#c0392b;
+}
